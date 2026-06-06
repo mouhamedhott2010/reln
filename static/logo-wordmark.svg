@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- reln wordmark — Fraunces italic 200 + signal-red period -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" fill="none" aria-label="reln">
+  <text x="0" y="36"
+        font-family="Fraunces, Georgia, 'Times New Roman', serif"
+        font-style="italic"
+        font-weight="300"
+        font-size="40"
+        letter-spacing="-0.02em"
+        fill="#0A0A0A">reln</text>
+  <circle cx="116" cy="36" r="5" fill="#B50000"/>
+</svg>
