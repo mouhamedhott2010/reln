@@ -1,19 +1,19 @@
 
-.terra { color: var(--terracotta); font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-style: italic; }
+.terra { color: var(--accent); font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-style: italic; }
 
 /* ── Onboarding overlay (30s tour) ─────────────────────────────── */
 .ob-back { position: fixed; inset: 0; background: rgba(10,9,7,0.72); backdrop-filter: blur(2px); z-index: 1100; opacity: 0; pointer-events: none; transition: opacity var(--dur-slow) var(--ease); }
 .ob-back.is-on { opacity: 1; pointer-events: auto; }
-.ob-spot { position: fixed; z-index: 1101; border-radius: var(--r-lg); box-shadow: 0 0 0 9999px rgba(10,9,7,0.72), 0 0 0 3px var(--terracotta), 0 0 24px var(--terra-glow); transition: top var(--dur-slow) var(--ease), left var(--dur-slow) var(--ease), width var(--dur-slow) var(--ease), height var(--dur-slow) var(--ease); pointer-events: none; }
+.ob-spot { position: fixed; z-index: 1101; border-radius: var(--r-lg); box-shadow: 0 0 0 9999px rgba(10,9,7,0.72), 0 0 0 3px var(--accent), 0 0 24px var(--accent-glow); transition: top var(--dur-slow) var(--ease), left var(--dur-slow) var(--ease), width var(--dur-slow) var(--ease), height var(--dur-slow) var(--ease); pointer-events: none; }
 .ob-card { position: fixed; z-index: 1102; width: min(360px, calc(100vw - 40px)); background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--r-lg); padding: var(--s-5); box-shadow: var(--sh-4); transition: top var(--dur-slow) var(--ease), left var(--dur-slow) var(--ease), opacity var(--dur-base) var(--ease); }
 .ob-card.is-leaving { opacity: 0; }
 .ob-card h4 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-style: italic; font-size: 22px; margin: 0 0 4px; color: var(--ink); }
-.ob-card .ob-step { font-size: 11px; letter-spacing: 0.08em; color: var(--terracotta); font-weight: 600; text-transform: uppercase; margin-bottom: 6px; }
+.ob-card .ob-step { font-size: 11px; letter-spacing: 0.08em; color: var(--accent); font-weight: 600; text-transform: uppercase; margin-bottom: 6px; }
 .ob-card p { font-size: 14px; line-height: 1.5; color: var(--text-soft); margin: 0 0 var(--s-4); }
 .ob-card .ob-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
 .ob-card .ob-progress { display: flex; gap: 6px; }
 .ob-card .ob-progress span { width: 18px; height: 3px; border-radius: 2px; background: var(--line-2); transition: background var(--dur-fast); }
-.ob-card .ob-progress span.is-on { background: var(--terracotta); }
+.ob-card .ob-progress span.is-on { background: var(--accent); }
 .ob-card .ob-foot .btn { padding: 0 var(--s-4); min-height: 36px; font-size: 13px; }
 
 /* ── Activity timeline (expandable row) ────────────────────────── */
@@ -23,7 +23,7 @@
 .tl-events { display: flex; flex-direction: column; gap: var(--s-3); }
 .tl-event { display: flex; align-items: flex-start; gap: var(--s-3); font-size: 13px; }
 .tl-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
-.tl-dot-info { background: var(--terracotta); }
+.tl-dot-info { background: var(--accent); }
 .tl-dot-warn { background: var(--amber); }
 .tl-dot-ok { background: var(--sage); }
 .tl-when { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 11px; min-width: 70px; }
